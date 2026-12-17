@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://kursorai.ru"><img src="banner.png" alt="Курсор: вайб-кодинг с нуля. Иван Аникеев" width="100%"></a>
+<a href="https://kursorai.ru"><img src="header.svg" alt="Курсор: вайб-кодинг с нуля. Иван Аникеев" width="100%"></a>
 
 # Иван Аникеев · Курсор
 
-### Вайб-кодинг с нуля на Claude Code, Codex и Cursor
+### Вайб-кодинг с нуля на Claude Code, Codex, Antigravity, OpenCode да и в целом с любым ИИ агентом
 
 **От идеи до работающего продукта за 60 минут. Опыт программирования не нужен.**
 
@@ -33,10 +33,10 @@
 
 | Проект | Что это |
 |---|---|
-| [**Репостбот**](https://reposterbot.ru) | Кросспостинг из Telegram в MAX и обратно |
+| [**Репостбот**](https://reposterbot.ru) | Кросспостинг из Telegram в MAX и обратно · [Telegram-бот](https://t.me/newreposterbot) |
 | [**Запев**](https://zapev.ru) | AI-генератор музыки: текст, музыка и вокал по описанию |
-| **Калорайзер** | Мобильное приложение: AI-трекер калорий по фото |
-| **DrewPlayer** | Мобильное приложение: офлайн-плеер |
+| [**Калорайзер**](https://kalorizer.kursorai.ru) | Мобильное приложение: AI-трекер калорий по фото · [Telegram-бот](https://t.me/kaloraizerbot) |
+| [**DrewPlayer**](https://music.drewdinner.ru) | Мобильное приложение: офлайн-плеер для твоей музыки |
 
 ## Чему учу
 
