@@ -1,0 +1,55 @@
+<div align="center">
+
+<a href="https://kursorai.ru"><img src="banner.png" alt="Курсор: вайб-кодинг с нуля. Иван Аникеев" width="100%"></a>
+
+# Иван Аникеев · Курсор
+
+### Вайб-кодинг с нуля на Claude Code, Codex и Cursor
+
+**От идеи до работающего продукта за 60 минут. Опыт программирования не нужен.**
+
+[![Сайт](https://img.shields.io/badge/САЙТ-kursorai.ru-0003FF?style=for-the-badge&labelColor=FEFFB5&color=0003FF)](https://kursorai.ru)
+[![Консультация](https://img.shields.io/badge/ЗАПИСАТЬСЯ-на_консультацию-000000?style=for-the-badge&labelColor=FEFFB5)](https://kursorai.ru/consultation)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-@kursorai-0003FF?style=for-the-badge&logo=telegram&logoColor=white&labelColor=FEFFB5)](https://t.me/kursorai)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-kursorairu-000000?style=for-the-badge&logo=youtube&logoColor=red&labelColor=FEFFB5)](https://www.youtube.com/@kursorairu)
+
+</div>
+
+---
+
+## Привет, я Иван 👋
+
+Я учу **вайб-кодингу** (vibe coding): как создавать сайты, Telegram-боты и мобильные приложения вместе с нейросетями, не умея писать код.
+
+Моя философия:
+
+```text
+Идея  →  Промпт  →  Результат
+```
+
+Я сам делаю на этом продукты и показываю, как это повторить. Каждый проект ниже собран одним человеком с помощью AI.
+
+## Что я сделал
+
+| Проект | Что это |
+|---|---|
+| [**Репостбот**](https://reposterbot.ru) | Кросспостинг из Telegram в MAX и обратно |
+| [**Запев**](https://zapev.ru) | AI-генератор музыки: текст, музыка и вокал по описанию |
+| **Калорайзер** | Мобильное приложение: AI-трекер калорий по фото |
+| **DrewPlayer** | Мобильное приложение: офлайн-плеер |
+
+## Чему учу
+
+- Запускать и развивать ИТ-продукты с нуля
+- Делать сайты и Telegram-ботов, от визитки до сложной автоматизации
+- Работать с Claude Code, Codex, Cursor и opencode
+- Находить первых клиентов и выходить на доход
+
+## Как попасть ко мне
+
+Консультация 1:1 на 60 минут: соберём первую рабочую версию вашего продукта, пропишем план развития и шаги к первым клиентам.
+
+**[Записаться на консультацию →](https://kursorai.ru/consultation)**
+
+<sub>vibe coding · вайбкодинг · вайб-кодинг · обучение вайбкодингу · Claude Code · Codex · Cursor · Telegram-боты · MAX-боты · AI-приложения · no-code · курс по вайбкодингу</sub>
+
