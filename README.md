@@ -42,7 +42,7 @@
 
 - Запускать и развивать ИТ-продукты с нуля
 - Делать сайты и Telegram-ботов, от визитки до сложной автоматизации
-- Работать с Claude Code, Codex, Cursor и opencode
+- Работать с Claude Code, Codex, Antigravity и OpenCode
 - Находить первых клиентов и выходить на доход
 
 ## Как попасть ко мне
@@ -51,5 +51,5 @@
 
 **[Записаться на консультацию →](https://kursorai.ru/consultation)**
 
-<sub>vibe coding · вайбкодинг · вайб-кодинг · обучение вайбкодингу · Claude Code · Codex · Cursor · Telegram-боты · MAX-боты · AI-приложения · no-code · курс по вайбкодингу</sub>
+<sub>vibe coding · вайбкодинг · вайб-кодинг · обучение вайбкодингу · Claude Code · Codex · Antigravity · OpenCode · Telegram-боты · MAX-боты · AI-приложения · no-code · курс по вайбкодингу</sub>
 
